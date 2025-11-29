@@ -1,0 +1,15 @@
+curl -sLO https://get.helm.sh/helm-v3.14.4-linux-amd64.tar.gz
+
+tar xf helm-v3.14.4-linux-amd64.tar.gz
+
+mv linux-amd64/helm /bin
+
+chmod +x /bin/helm
+
+helm version
+
+mkdir -p /etc/bash_completion.d
+
+helm completion bash > /etc/bash_completion.d/helm
+
+source <(helm completion bash)

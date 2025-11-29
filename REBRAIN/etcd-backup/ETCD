@@ -1,0 +1,11 @@
+sudo nano /usr/local/bin/etcd-backup.sh
+
+sudo chmod +x /usr/local/bin/etcd-backup.sh
+
+sudo crontab -e
+
+*/5 * * * * /usr/local/bin/etcd-backup.sh
+
+sudo /usr/local/bin/etcd-backup.sh - тестовый запуск вручную
+
+sudo tail -f /var/log/etcd-backup.log

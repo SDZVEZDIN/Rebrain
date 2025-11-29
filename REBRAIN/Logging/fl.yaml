@@ -1,0 +1,28 @@
+config:
+  outputs: |
+    [OUTPUT]
+        Name es
+        Match kube.*
+        Host elastic-es-http.logging.svc.cluster.local
+        Port 9200 
+        tls On
+        tls.verify False
+        HTTP_User elastic
+        HTTP_Passwd W8m8iDffObb5DS042716QV0O
+        Suppress_Type_Name On
+        Logstash_Format On
+        Retry_Limit False
+
+    [OUTPUT]
+        Name es
+        Match host.*
+        Host elastic-es-http.logging.svc.cluster.local
+        Port 9200
+        tls On
+        tls.verify False
+        HTTP_User elastic
+        HTTP_Passwd W8m8iDffObb5DS042716QV0O
+        Suppress_Type_Name On
+        Logstash_Format On
+        Logstash_Prefix node
+        Retry_Limit False

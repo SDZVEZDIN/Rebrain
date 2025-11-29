@@ -1,0 +1,2 @@
+helm repo add fluent https://fluent.github.io/helm-charts
+helm upgrade --install -n logging fluent fluent/fluent-bit -f fl.yaml

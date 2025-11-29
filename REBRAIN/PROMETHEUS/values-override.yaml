@@ -1,0 +1,33 @@
+alertmanager:
+  ingress:
+    enabled: true
+    ingressClassName: nginx
+    annotations: {}
+    labels: {}
+    hosts:
+       - alertmanager.158.160.209.118.nip.io
+
+    paths:
+      - /
+
+grafana:
+  ingress:
+    enabled: true
+    ingressClassName: nginx
+    annotations: {}
+    labels: {}
+    hosts:
+       - grafana.158.160.209.118.nip.io
+    paths:
+      - /
+
+prometheus:
+  ingress:
+    enabled: true
+    ingressClassName: nginx
+    annotations: {}
+    labels: {}
+    hosts:
+       - prom.158.160.209.118.nip.io
+    paths:
+      - /

@@ -1,0 +1,7 @@
+nano inventory/sample/group_vars/all/all.yml
+
+## External LB example config
+apiserver_loadbalancer_domain_name: "51.250.37.249"
+loadbalancer_apiserver:
+   address: "51.250.37.249"
+   port: 6443

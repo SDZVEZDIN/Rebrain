@@ -1,0 +1,6 @@
+helm_enabled: true
+metrics_server_enabled: true
+kube_proxy_strict_arp: true
+kubeconfig_localhost: false
+kubectl_localhost: true
+local_path_provisioner_enabled: true

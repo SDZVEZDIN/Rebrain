@@ -1,0 +1,13 @@
+git clone https://github.com/elastic/cloud-on-k8s
+
+helm upgrade --install -n elasticsearch --create-namespace elastic-operator \
+--set config.containerRegistry=docker.io \
+--set config.containerRepository=elastic \
+--set image.repository=docker.io/elastic/eck-operator \
+--set image.tag=2.14.0 \
+./cloud-on-k8s/deploy/eck-operator
+
+cd cloud-on-k8s/deploy/eck-stack
+
+
+helm upgrade --install -n elasticsearch --create-namespace -f values-override.yaml eck .
